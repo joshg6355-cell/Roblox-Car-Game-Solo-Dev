@@ -235,14 +235,14 @@ Full step-by-step instructions (including manual copy-paste installation) are in
 ## Game Screenshots
 
 ### Vehicle Customization
-![Customization](Screenshots/Customization%20UI.png)
+[![Customization](Screenshots/Customization%20UI.png)](https://github.com/joshg6355-cell/Roblox-Car-Game-Solo-Dev/blob/main/Roblox-Car-Game/Screenshots/Customization%20UI.png)
 
 ### Dealership
-![Dealership](Screenshots/Dealership%20UI.png)
+[![Dealership](Screenshots/Dealership%20UI.png)](https://github.com/joshg6355-cell/Roblox-Car-Game-Solo-Dev/blob/main/Roblox-Car-Game/Screenshots/Dealership%20UI.png)
 
 ### Showroom
-![Showroom](Screenshots/Inside%20Dealer%20Showroom.png)
+[![Showroom](Screenshots/Inside%20Dealer%20Showroom.png)](https://github.com/joshg6355-cell/Roblox-Car-Game-Solo-Dev/blob/main/Roblox-Car-Game/Screenshots/Inside%20Dealer%20Showroom.png)
 
 ### Vehicle Spawner
-![Spawner](Screenshots/Spawner%20UI.png)
+[![Spawner](Screenshots/Spawner%20UI.png)](https://github.com/joshg6355-cell/Roblox-Car-Game-Solo-Dev/blob/main/Roblox-Car-Game/Screenshots/Spawner%20UI.png)
 **Active development.** All 17 Luau scripts are organized, free of duplicates, and free of deprecated `wait()`/`loadstring()`/`HttpService` calls. One verified bug (`#` stripped by client plate input filter in `CustomizationClient.client.luau`) and one offline test bug (`rawget` argument in `tests/plate_persistence_test.luau`) were fixed in this update. Visual layout, audio, driving physics, live DataStores, and `Motor6D` built-in license plates still require verification inside Roblox Studio. See [PROJECT-REPORT.md](PROJECT-REPORT.md) for the full audit.
