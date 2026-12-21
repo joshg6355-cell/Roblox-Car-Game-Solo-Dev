@@ -1,0 +1,78 @@
+{
+  "name": "JG-Motorsports-Roblox-Car-Game",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "$ignoreUnknownInstances": true,
+      "AdminConfig": {
+        "$path": "src/Shared/Config/AdminConfig.luau"
+      },
+      "JobConfig": {
+        "$path": "src/Shared/Config/JobConfig.luau"
+      },
+      "DealershipConfig": {
+        "$path": "src/Vehicles/Configurations/DealershipConfig.luau"
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "$ignoreUnknownInstances": true,
+      "PlayerDataManager": {
+        "$path": "src/Server/Data/PlayerDataManager.luau"
+      },
+      "DealershipServer": {
+        "$path": "src/Server/Economy/DealershipServer.server.luau"
+      },
+      "JobServer": {
+        "$path": "src/Server/Economy/JobServer.server.luau"
+      },
+      "CustomizationServer": {
+        "$path": "src/Server/Vehicles/CustomizationServer.server.luau"
+      },
+      "CityBuilder": {
+        "$path": "src/Server/Services/CityBuilder.server.luau"
+      },
+      "MainMenuServer": {
+        "$path": "src/Server/Services/MainMenuServer.server.luau"
+      },
+      "AdminServer": {
+        "$path": "src/Server/Player/AdminServer.server.luau"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "$ignoreUnknownInstances": true,
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "$ignoreUnknownInstances": true,
+        "AdminClient": {
+          "$path": "src/Client/Controllers/AdminClient.client.luau"
+        },
+        "DealershipClient": {
+          "$path": "src/Client/UI/DealershipClient.client.luau"
+        },
+        "CustomizationClient": {
+          "$path": "src/Client/UI/CustomizationClient.client.luau"
+        },
+        "JobClient": {
+          "$path": "src/Client/UI/JobClient.client.luau"
+        },
+        "MainMenuClient": {
+          "$path": "src/Client/UI/MainMenuClient.client.luau"
+        },
+        "SettingsClient": {
+          "$path": "src/Client/UI/SettingsClient.client.luau"
+        }
+      }
+    },
+    "ServerStorage": {
+      "$className": "ServerStorage",
+      "$ignoreUnknownInstances": true
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "$ignoreUnknownInstances": true
+    }
+  }
+}
